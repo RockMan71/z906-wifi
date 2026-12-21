@@ -1,0 +1,16 @@
+# your own settings and passwords
+include/config.h
+
+# build output (firmware images contain your WiFi and MQTT passwords)
+.pio/
+build/
+*.bin
+*.elf
+
+# host tests
+test/test_core
+test/test_mqtt
+
+# editors / OS
+.vscode/
+.DS_Store
